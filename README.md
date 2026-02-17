@@ -9,9 +9,7 @@ unfortunately doesn't work anymore, because ArgoCD changed how
 these plugins must be deployed.
 
 This is a very basic proof of concept to deploy an application
-with ArgoCD using ytt. To try it, you'll need to adjust the
-repository path in the application.yaml file (I might tweak it
-to point to this gist in the future if that helps).
+with ArgoCD using ytt.
 
 Here is how it works - at least, how I understand it works:
 - before "syncing" our app (=applying the YAML), ArgoCD needs

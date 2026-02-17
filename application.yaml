@@ -10,9 +10,9 @@ spec:
     syncOptions:
     - CreateNamespace=true
   source:
-    repoURL: https://FIXME/
+    repoURL: https://jpetazzo/argocd-and-ytt/
     targetRevision: main
-    path: FIXME/app-with-ytt
+    path: app-with-ytt
     plugin:
       name: ytt-v1.0
   destination:
